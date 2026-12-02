@@ -4,7 +4,14 @@
     <title>Teamfight Tactics — Patch Notes</title>
     <link>https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/</link>
     <description>Notes de patch officielles françaises de Teamfight Tactics.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 21:45:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:12:05 GMT</lastBuildDate>
+    <item>
+      <title>Notes de patch 19.1 de TFT</title>
+      <link>https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-19-1</link>
+      <guid isPermaLink="true">https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-19-1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Que la grande tournée du Prismatic Tour commence !</description>
+    </item>
     <item>
       <title>Notes de patch 18.7 de TFT</title>
       <link>https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-18-7</link>
@@ -137,13 +144,6 @@
       <guid isPermaLink="true">https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-16-6</guid>
       <pubDate>Tue, 03 Mar 2026 19:00:00 GMT</pubDate>
       <description>Unlocks unlocked! 16.6 brings sweeping changes to Unlock access.</description>
-    </item>
-    <item>
-      <title>Notes de patch 16.5 de TFT</title>
-      <link>https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-16-5</link>
-      <guid isPermaLink="true">https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-16-5</guid>
-      <pubDate>Wed, 18 Feb 2026 19:00:00 GMT</pubDate>
-      <description>We’re past the halfway mark with Lore &amp; Legends and we’re focusing on more specific balance changes.</description>
     </item>
   </channel>
 </rss>
