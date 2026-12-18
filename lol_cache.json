@@ -153,5 +153,10 @@
     "title": "Résumé : Dev Update de la saison 1 de 2027",
     "description": "Un petit résumé des changements discutés dans le Dev Update du jour.",
     "pubDate": "Mon, 16 Nov 2026 16:00:00 GMT"
+  },
+  "https://www.leagueoflegends.com/fr-fr/news/dev/dev-ranked-rush": {
+    "title": "/dev : Rush Classé",
+    "description": "Ce que vous devez savoir avant de commencer votre ascension en janvier.",
+    "pubDate": "Fri, 18 Dec 2026 16:00:00 GMT"
   }
 }

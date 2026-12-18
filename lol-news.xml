@@ -5,7 +5,14 @@
     <link>https://www.leagueoflegends.com/fr-fr/news/</link>
     <description>Actualités officielles françaises de League of Legends.</description>
     <atom:link href="https://shynen.github.io/tensho-cod-rss/lol-news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 16:02:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:24:52 GMT</lastBuildDate>
+    <item>
+      <title>/dev : Rush Classé</title>
+      <link>https://www.leagueoflegends.com/fr-fr/news/dev/dev-ranked-rush</link>
+      <guid isPermaLink="true">https://www.leagueoflegends.com/fr-fr/news/dev/dev-ranked-rush</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Ce que vous devez savoir avant de commencer votre ascension en janvier.</description>
+    </item>
     <item>
       <title>Résumé : Dev Update de la saison 1 de 2027</title>
       <link>https://www.leagueoflegends.com/fr-fr/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001</link>
